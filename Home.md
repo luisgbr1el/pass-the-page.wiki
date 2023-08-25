@@ -6,8 +6,8 @@ O **Pass the Page** se trata de uma plataforma de doação de livros que promove
 - **Público-alvo:** Pessoas que desejam doar livros que não querem mais e pessoas que gostam de ler.
 
 ## Membros
-- Diego Targino ([@diego-targino](https://github.com/diego-targino))
-- Ianny Gabriely ([@iannygabriely](https://github.com/iannygabriely))
-- Júnior Veras ([@juniodevs](https://github.com/juniodevs))
-- Luis Gabriel ([@luisgbr1el](https://github.com/luisgbr1el))
-- Mabel Frota ([@mabelfrota](https://github.com/mabelfrota))
+- Diego Targino ([diego-targino](https://github.com/diego-targino)) - 538289
+- Ianny Gabriely ([iannygabriely](https://github.com/iannygabriely)) - 537915
+- Júnior Veras ([juniodevs](https://github.com/juniodevs)) - 542303
+- Luis Gabriel ([luisgbr1el](https://github.com/luisgbr1el)) - 538783
+- Mabel Frota ([mabelfrota](https://github.com/mabelfrota)) - 537174
