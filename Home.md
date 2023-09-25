@@ -5,6 +5,12 @@ O **Pass the Page** se trata de uma plataforma de doação de livros que promove
 - **Problema a ser resolvido:** Descarte de livros inutilizados;
 - **Público-alvo:** Pessoas que desejam doar livros que não querem mais e pessoas que gostam de ler.
 
+## Visão de negócio
+- Ser responsável pela troca/doação de milhares de livros;
+- Ser reconhecida como a pioneira na área;
+- Ser responsável pela diminuição em massa do descarte de livros;
+- Ser responsável pelo incentivo de milhares de pessoas à leitura.
+
 ## Membros
 - Diego Targino ([diego-targino](https://github.com/diego-targino)) - 538289
 - Ianny Gabriely ([iannygabriely](https://github.com/iannygabriely)) - 537915
