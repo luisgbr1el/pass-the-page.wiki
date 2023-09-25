@@ -21,5 +21,9 @@ O **Pass the Page** se trata de uma plataforma de doação de livros que promove
 ## Casos de uso
 |Caso|Descrição|
 |-|-|
-|Doar livro|Um usuário possui um livro que o mesmo já leu ou não lhe é mais necessário. O usuário então adiciona o livro na plataforma com suas informações (Título, autor, editora, edição, sinopse, etc).|
-|Receber livro|Um usuário deseja ler um livro que lhe interessa mas que está aberto a receber livros já utilizados. O usuário então entra na plataforma, procura um livro e consegue "resgatar" o mesmo, informando seu endereço e informações para contato.|
+|Doar livro|Um usuário possui um livro que o mesmo já leu ou não lhe é mais necessário. O usuário então adiciona o livro na plataforma com suas informações (título, autor, editora, edição, sinopse, etc).|
+|Enviar livro|O usuário proprietário do livro que outro usuário solicitou recebe uma notificação de que possui um usuário interessado no livro. O proprietário então terá acesso ao endereço do usuário irá até a transportadora para enviar o livro.|
+
+## Lista de riscos
+- Não ser feita a entrega ou o envio dos livros pelos proprietários;
+- O usuário interessado em um livro desistir da aquisição após o envio ser realizado pelo proprietário do livro;
