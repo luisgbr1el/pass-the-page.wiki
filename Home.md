@@ -25,5 +25,5 @@ O **Pass the Page** se trata de uma plataforma de doação de livros que promove
 |Enviar livro|O usuário proprietário do livro que outro usuário solicitou recebe uma notificação de que possui um usuário interessado no livro. O proprietário então terá acesso ao endereço do usuário irá até a transportadora para enviar o livro.|
 
 ## Lista de riscos
-- Não ser feita a entrega ou o envio dos livros pelos proprietários;
-- O usuário interessado em um livro desistir da aquisição após o envio ser realizado pelo proprietário do livro;
+- Não ser feita a entrega ou o envio do livro pelo proprietário;
+- O usuário interessado em um livro desiste da aquisição após o envio ser realizado pelo proprietário;
