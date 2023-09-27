@@ -1,0 +1,4 @@
+- Não ser feita a entrega ou o envio do livro pelo proprietário;
+- O usuário interessado em um livro desiste da aquisição após o envio ser realizado pelo proprietário;
+- O proprietário fez o anúncio de um livro em más condições;
+- O proprietário fez o envio de um livro diferente do que foi anunciado ou solicitado pelo usuário interessado;
