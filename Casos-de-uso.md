@@ -1,6 +1,10 @@
 ## 1. Resumidos
 > Listagem de casos de uso resumidos.
-- ...
+- selecione a aba "meu perfil".
+- selecione a opção "meus livros".
+- selecione a opção "doação".
+- selecione um dos livros da sua coleção de livros para doação e clique em remover.
+
 
 ## 2. Informais
 > Listagem de casos de uso informais.
