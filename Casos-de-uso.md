@@ -1,13 +1,12 @@
 ## 1. Resumidos
 > Listagem de casos de uso resumidos.
 
-### 1.1 Remover livro
-- selecione a aba "meu perfil".
-- selecione a opção "meus livros".
-- selecione a opção "doação".
-- selecione um dos livros da sua coleção de livros para doação e clique em remover.
-- informe qual o motivo da remoção (perdeu, vendeu, desistiu, etc).
-
+### 1.1. Remover livro
+1. Selecione a aba "meu perfil";
+2. Selecione a opção "meus livros";
+3. Selecione a opção "doação";
+4. Selecione um dos livros da sua coleção de livros para doação e clique em remover;
+5. Informe qual o motivo da remoção (perdeu, vendeu, desistiu, etc).
 
 ## 2. Informais
 > Listagem de casos de uso informais.
