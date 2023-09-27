@@ -31,4 +31,4 @@ O usuário proprietário do livro que outro usuário solicitou recebe uma notifi
 
 **Fluxo alternativo:**
 1. O usuário informa um título de livro não reconhecido pelo sistema.
-2. O usuário deve informar o título novamente, o corrigindo.
+     - O usuário deve informar o título novamente, o corrigindo.
