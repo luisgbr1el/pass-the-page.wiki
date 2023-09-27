@@ -16,7 +16,7 @@ O usuário proprietário do livro que outro usuário solicitou recebe uma notifi
 
 ### 3.1. Solicitar livro
 
-**Pré-requisito:** ter em mente um título de livro.
+**Pré-requisito:** Ter em mente um título de livro.
 
 **Ator principal:** Usuário.
 
@@ -35,7 +35,7 @@ O usuário proprietário do livro que outro usuário solicitou recebe uma notifi
 
 ### 3.2. Editar perfil
 
-**Pré-requisito:** ter uma conta cadastrada no Pass the Page.
+**Pré-requisito:** Ter uma conta cadastrada no Pass the Page.
 
 **Ator principal:** Usuário.
 
@@ -52,3 +52,24 @@ O usuário proprietário do livro que outro usuário solicitou recebe uma notifi
      - O usuário deve escolher outra imagem.
 2. O usuário adiciona um endereço não reconhecido.
      - O usuário deve informar um endereço novo e válido.
+
+### 3.3. Fazer cadastro
+
+**Pré-requisito:** Ter 18 anos ou mais.
+
+**Ator principal:** Usuário.
+
+**Interessados:** Usuário que deseja criar uma conta no Pass the Page.
+
+**Garantia de sucesso:** O usuário será cadastrado no sistema.
+
+**Fluxo principal:**
+1. O usuário deve informar seu endereço de _e-mail_;
+2. O usuário deve criar uma senha para ser usada no _login_;
+3. O usuário deve criar um nome de usuário.
+
+**Fluxo alternativo:**
+1. O usuário informa um endereço de e-mail que já está sendo utilizando em outra conta;
+     - O sistema deve informar o problema ao usuário e pedir que ele tente fazer _login_ na conta já existente.
+2. O usuário escolhe um nome de usuário que já está em uso.
+     - O sistema deve pedir que o usuário escolha outro nome.
