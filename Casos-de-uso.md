@@ -73,3 +73,22 @@ O usuário proprietário do livro que outro usuário solicitou recebe uma notifi
      - O sistema deve informar o problema ao usuário e pedir que ele tente fazer _login_ na conta já existente.
 2. O usuário escolhe um nome de usuário que já está em uso.
      - O sistema deve pedir que o usuário escolha outro nome.
+
+### 3.4. Excluir livro
+
+**Pré-requisito:** Um livro ter sido doado.
+
+**Ator principal:** Sistema.
+
+**Interessados:** Usuário que vai receber os livros doados, pois não pode receber um livro que já foi repassado.
+
+**Garantia de sucesso:** o livro será excluído do sistema/aba de livros disponíveis do usuário doador.
+
+**Fluxo principal:** 
+1. O sistema constata que o livro foi doado.
+2. O livro é retirado pelo sistema das abas de livros disponíveis, tanto no perfil do usuário doador quanto das páginas de explorar pelo.
+
+
+
+
+
