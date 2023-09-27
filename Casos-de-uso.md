@@ -69,7 +69,7 @@ O usuário proprietário do livro que outro usuário solicitou recebe uma notifi
 3. O usuário deve criar um nome de usuário.
 
 **Fluxo alternativo:**
-1. O usuário informa um endereço de e-mail que já está sendo utilizando em outra conta;
+1. O usuário informa um endereço de _e-mail_ que já está sendo utilizando em outra conta;
      - O sistema deve informar o problema ao usuário e pedir que ele tente fazer _login_ na conta já existente.
 2. O usuário escolhe um nome de usuário que já está em uso.
      - O sistema deve pedir que o usuário escolha outro nome.
