@@ -1,5 +1,7 @@
 ## 1. Resumidos
 > Listagem de casos de uso resumidos.
+
+### 1.1 Remover livro
 - selecione a aba "meu perfil".
 - selecione a opção "meus livros".
 - selecione a opção "doação".
