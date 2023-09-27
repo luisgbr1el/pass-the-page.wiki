@@ -6,6 +6,7 @@
 - selecione a opção "meus livros".
 - selecione a opção "doação".
 - selecione um dos livros da sua coleção de livros para doação e clique em remover.
+- informe qual o motivo da remoção (perdeu, vendeu, desistiu, etc).
 
 
 ## 2. Informais
