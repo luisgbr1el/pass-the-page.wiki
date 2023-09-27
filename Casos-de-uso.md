@@ -13,11 +13,11 @@
 
 **Garantia de sucesso:** O sistema receberá a solicitação do usuário.
 
-### Fluxo principal:
+### Fluxo principal
 1. Sistema recebe do usuário o título de um livro.
 2. Sistema reconhece o livro e pede ao usuário para adicionar o autor, editora, edição, sinopse e etc.
 3. Sistema adiciona a solicitação no perfil do usuário.
 
-### Fluxo alternativo: 
+### Fluxo alternativo
 1. O usuário informa um título de livro não reconhecido pelo sistema.
 2. O usuário deve informar o título novamente, o corrigindo.
