@@ -62,15 +62,23 @@ Os usuários podem conversar entre si por meio de mensagems diretas dentro da pl
 **Garantia de sucesso:** O usuário será cadastrado no sistema.
 
 **Fluxo principal:**
-1. O usuário deve informar seu endereço de _e-mail_;
-2. O usuário deve criar uma senha para ser usada no _login_;
-3. O usuário deve criar um nome de usuário.
+1. O usuário deve criar um nome de usuário.
+2. O usuário deve informar seu endereço de _e-mail_;
+3. O usuário deve criar uma senha para ser usada no _login_;
+4. O usuário deve informar sua data de nascimento;
+5. O usuário deve informar seu número de telefone.
 
 **Fluxo alternativo:**
-1. O usuário informa um endereço de _e-mail_ que já está sendo utilizando em outra conta;
+1. O usuário escolhe um nome de usuário que já está em uso;
+     - O sistema deve pedir que o usuário digite um _username_ válido.
+2. O usuário informa um endereço de _e-mail_ que já está sendo utilizando em outra conta;
      - O sistema deve informar o problema ao usuário e pedir que ele tente fazer _login_ na conta já existente.
-2. O usuário escolhe um nome de usuário que já está em uso.
-     - O sistema deve pedir que o usuário escolha outro nome.
+3. O usuário informa uma senha fraca ou que não corresponda ao tamanho mínimo de caracteres;
+     - O sistema deve informar o problema ao usuário e pedir que ele digite uma senha válida.
+4. O usuário informa uma data de nascimento inválida ou que corresponda a menos de 18 anos;
+     - O sistema deve informar o problema ao usuário e pedir que ele digite uma data de nascimento válida.
+5. O usuário informa um número de telefone inválido ou que já está em uso.
+     - O sistema deve informar o problema ao usuário e pedir que ele digite um número de telefone válido.
 
 ### 3.2. Editar perfil
 
