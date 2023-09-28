@@ -106,7 +106,7 @@ Os usuários podem conversar entre si por meio de mensagems diretas dentro da pl
 
 **Fluxo principal:** 
 1. O sistema constata que o livro foi doado.
-2. O livro é retirado pelo sistema das abas de livros disponíveis, tanto no perfil do usuário doador quanto das páginas de explorar pelo.
+2. O livro é retirado pelo sistema das abas de livros disponíveis, tanto no perfil do usuário doador quanto das páginas de explorar.
 
 
 
