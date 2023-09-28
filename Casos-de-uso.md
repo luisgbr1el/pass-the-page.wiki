@@ -9,9 +9,9 @@
 - Informe qual o motivo da remoção (perdeu, vendeu, desistiu, etc).
 
 ### 1.2. Comentar livro
-- selecione um livro (da aba explorar ou do perfil de algum usuário)
-- clique em "comentários"
-- clique em "escrever um comentário"
+- selecione um livro (da aba explorar ou do perfil de algum usuário);
+- clique em "comentários";
+- clique em "escrever um comentário";
 - escreva seus pensamentos acerca do livro (críticas, avaliações, gostos).
 - clique em "publicar".
 
