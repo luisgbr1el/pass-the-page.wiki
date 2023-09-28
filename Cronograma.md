@@ -1,4 +1,3 @@
-## Cronograma
 |Data|Iteração|Atividade|
 |-|-|-|
 |25/08/2023|1|Início da fase de concepção|
