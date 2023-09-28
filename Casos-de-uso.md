@@ -34,24 +34,26 @@ Os usuários podem conversar entre si por meio de mensagems diretas dentro da pl
 ## 3. Completos
 > Listagem de casos de uso completos.
 
-### 3.1. Solicitar livro
+### 3.1. Fazer cadastro
 
-**Pré-requisito:** Ter em mente um título de livro.
+**Pré-requisito:** Ter 18 anos ou mais.
 
 **Ator principal:** Usuário.
 
-**Interessados:** Usuário que deseja solicitar um livro.
+**Interessados:** Usuário que deseja criar uma conta no Pass the Page.
 
-**Garantia de sucesso:** O sistema receberá a solicitação do usuário.
+**Garantia de sucesso:** O usuário será cadastrado no sistema.
 
 **Fluxo principal:**
-1. Sistema recebe do usuário o título de um livro;
-2. Sistema reconhece o livro e pede ao usuário para adicionar o autor, editora, edição, sinopse e etc;
-3. Sistema adiciona a solicitação no perfil do usuário.
+1. O usuário deve informar seu endereço de _e-mail_;
+2. O usuário deve criar uma senha para ser usada no _login_;
+3. O usuário deve criar um nome de usuário.
 
 **Fluxo alternativo:**
-1. O usuário informa um título de livro não reconhecido pelo sistema.
-     - O usuário deve informar o título novamente, o corrigindo.
+1. O usuário informa um endereço de _e-mail_ que já está sendo utilizando em outra conta;
+     - O sistema deve informar o problema ao usuário e pedir que ele tente fazer _login_ na conta já existente.
+2. O usuário escolhe um nome de usuário que já está em uso.
+     - O sistema deve pedir que o usuário escolha outro nome.
 
 ### 3.2. Editar perfil
 
@@ -73,26 +75,24 @@ Os usuários podem conversar entre si por meio de mensagems diretas dentro da pl
 2. O usuário adiciona um endereço não reconhecido.
      - O usuário deve informar um endereço novo e válido.
 
-### 3.3. Fazer cadastro
+### 3.3. Solicitar livro
 
-**Pré-requisito:** Ter 18 anos ou mais.
+**Pré-requisito:** Ter em mente um título de livro.
 
 **Ator principal:** Usuário.
 
-**Interessados:** Usuário que deseja criar uma conta no Pass the Page.
+**Interessados:** Usuário que deseja solicitar um livro.
 
-**Garantia de sucesso:** O usuário será cadastrado no sistema.
+**Garantia de sucesso:** O sistema receberá a solicitação do usuário.
 
 **Fluxo principal:**
-1. O usuário deve informar seu endereço de _e-mail_;
-2. O usuário deve criar uma senha para ser usada no _login_;
-3. O usuário deve criar um nome de usuário.
+1. Sistema recebe do usuário o título de um livro;
+2. Sistema reconhece o livro e pede ao usuário para adicionar o autor, editora, edição, sinopse e etc;
+3. Sistema adiciona a solicitação no perfil do usuário.
 
 **Fluxo alternativo:**
-1. O usuário informa um endereço de _e-mail_ que já está sendo utilizando em outra conta;
-     - O sistema deve informar o problema ao usuário e pedir que ele tente fazer _login_ na conta já existente.
-2. O usuário escolhe um nome de usuário que já está em uso.
-     - O sistema deve pedir que o usuário escolha outro nome.
+1. O usuário informa um título de livro não reconhecido pelo sistema.
+     - O usuário deve informar o título novamente, o corrigindo.
 
 ### 3.4. Excluir livro
 
@@ -107,7 +107,6 @@ Os usuários podem conversar entre si por meio de mensagems diretas dentro da pl
 **Fluxo principal:** 
 1. O sistema constata que o livro foi doado.
 2. O livro é retirado pelo sistema das abas de livros disponíveis, tanto no perfil do usuário doador quanto das páginas de explorar pelo.
-
 
 
 
