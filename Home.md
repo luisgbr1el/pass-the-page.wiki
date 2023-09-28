@@ -17,3 +17,6 @@ O **Pass the Page** se trata de uma plataforma de doação de livros que promove
 - Ser reconhecida como a pioneira na área;
 - Ser responsável pela diminuição em massa do descarte de livros;
 - Ser responsável pelo incentivo de milhares de pessoas à leitura.
+
+## Prototipação
+- Ferramenta de **prototipação de interface** utilizada: [Figma](https://www.figma.com).
