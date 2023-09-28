@@ -20,6 +20,9 @@ O usuário proprietário do livro que outro usuário solicitou recebe uma notifi
 ### 2.3. Buscar livros disponíveis
 O usuário pode pesquisar por livros disponíveis para doação, procurando tanto por títulos específicos quanto navegando por um tema e filtrando os resultados por gênero, autor, ou localização (proximidade do doador).
 
+### 2.4. Chat entre usuários
+Os usuários podem conversar entre si por meio de mensagems diretas dentro da plataforma, tanto para combinar detalhes sobre as doações quanto para criar amizades.
+
 ## 3. Completos
 > Listagem de casos de uso completos.
 
