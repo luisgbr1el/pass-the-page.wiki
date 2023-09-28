@@ -21,7 +21,7 @@
 - selecione a opção "recebidos";
 - escolha um de seus livros e o selecione;
 - clique em "escrever avaliação";
-- escreva sua opinião nos campos "condições do livro", "experiência na retirada" e "tempo de entrega";
+- escreva seus pensamentos nos campos "condições do livro", "experiência na retirada" e "tempo de entrega";
 - adicione suas considerações gerais;
 - clique em enviar.
 
