@@ -25,6 +25,14 @@
 - adicione suas considerações gerais;
 - clique em enviar.
 
+### 1.4. Adicionar livro em uma lista
+- selecione a aba "explorar";
+- escolha um livro de sua preferência e o selecione;
+- clique no ícone "+" ao lado do título do livro;
+- adicione o livro em uma lista já existente ou crie uma nova, a nomendo por exemplo como "livros lidos". A lista será exibida no seu perfil.
+
+
+
 ## 2. Informais
 > Listagem de casos de uso informais.
 
