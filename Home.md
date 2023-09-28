@@ -18,6 +18,13 @@ O **Pass the Page** se trata de uma plataforma de doação de livros que promove
 - Ser responsável pela diminuição em massa do descarte de livros;
 - Ser responsável pelo incentivo de milhares de pessoas à leitura.
 
+## Cronograma
+|Data|Iteração|Atividade|
+|-|-|-|
+|25/08/2023|1|Início da fase de concepção|
+|-|-|-|
+|08/12/2023|3|Entrega final|
+
 ## Prototipação
 - Ferramenta de **prototipação de interface** utilizada: [Figma](https://www.figma.com).
      - Protótipos localizados nos [Casos de uso](https://github.com/luisgbr1el/pass-the-page/wiki/Casos-de-uso).
