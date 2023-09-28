@@ -100,24 +100,23 @@ Os usuários podem conversar entre si por meio de mensagems diretas dentro da pl
 2. O usuário adiciona um endereço não reconhecido.
      - O usuário deve informar um endereço novo e válido.
 
-### 3.3. Solicitar livro
+### 3.3. Visualizar informações do livro
 
-**Pré-requisito:** Ter em mente um título de livro.
+**Pré-requisito:** Selecionar um livro dos resultados vindos da pesquisa realizada anteriormente.
 
 **Ator principal:** Usuário.
 
 **Interessados:** Usuário que deseja solicitar um livro.
 
-**Garantia de sucesso:** O sistema receberá a solicitação do usuário.
+**Garantia de sucesso:** O sistema mostrará as informações do livro anunciado.
 
 **Fluxo principal:**
-1. Sistema recebe do usuário o título de um livro;
-2. Sistema reconhece o livro e pede ao usuário para adicionar o autor, editora, edição, sinopse e etc;
-3. Sistema adiciona a solicitação no perfil do usuário.
+1. O usuário seleciona um livro dos resultados da pesquisa;
+2. Sistema mostra as informações do livro contendo título, autor, edição, editora, ano, nome do proprietário, localização do proprietário, etc;
 
 **Fluxo alternativo:**
-1. O usuário informa um título de livro não reconhecido pelo sistema.
-     - O usuário deve informar o título novamente, o corrigindo.
+1. O livro não existe mais no banco de dados ou já foi "resgatado" durante a busca feita pelo usuário.
+     - O sistema deve mostrar a mensagem de que o livro não está mais disponível para "resgatar".
 
 ### 3.4. Excluir livro
 
@@ -132,7 +131,3 @@ Os usuários podem conversar entre si por meio de mensagems diretas dentro da pl
 **Fluxo principal:** 
 1. O sistema constata que o livro foi doado.
 2. O livro é retirado pelo sistema das abas de livros disponíveis, tanto no perfil do usuário doador quanto das páginas de explorar.
-
-
-
-
