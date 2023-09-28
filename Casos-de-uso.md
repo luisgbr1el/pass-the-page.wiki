@@ -8,6 +8,14 @@
 4. Selecione um dos livros da sua coleção de livros para doação e clique em remover;
 5. Informe qual o motivo da remoção (perdeu, vendeu, desistiu, etc).
 
+### 1.2. Comentar livro
+- selecione um livro (da aba explorar ou do perfil de algum usuário)
+- clique em "comentários"
+- clique em "escrever um comentário"
+- escreva seus pensamentos acerca do livro (críticas, avaliações, gostos).
+- clique em "publicar".
+
+
 ## 2. Informais
 > Listagem de casos de uso informais.
 
