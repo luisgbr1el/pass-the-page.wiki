@@ -20,3 +20,4 @@ O **Pass the Page** se trata de uma plataforma de doação de livros que promove
 
 ## Prototipação
 - Ferramenta de **prototipação de interface** utilizada: [Figma](https://www.figma.com).
+     - Protótipos localizados nos [Casos de uso](https://github.com/luisgbr1el/pass-the-page/wiki/Casos-de-uso).
