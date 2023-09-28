@@ -15,6 +15,15 @@
 - escreva seus pensamentos acerca do livro (críticas, avaliações, gostos).
 - clique em "publicar".
 
+### 1.3. Avaliar livro recebido
+- selecione a aba "meu perfil";
+- selecione a opção "meus livros";
+- selecione a opção "recebidos";
+- escolha um de seus livros e o selecione;
+- clique em "escrever avaliação";
+- escreva sua opinião nos campos "condições do livro", "experiência na retirada" e "tempo de entrega";
+- adicione suas considerações gerais;
+- clique em enviar.
 
 ## 2. Informais
 > Listagem de casos de uso informais.
