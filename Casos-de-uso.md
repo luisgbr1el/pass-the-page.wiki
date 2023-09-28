@@ -17,6 +17,9 @@ Um usuário possui um livro que o mesmo já leu ou não lhe é mais necessário.
 ### 2.2. Enviar livro
 O usuário proprietário do livro que outro usuário solicitou recebe uma notificação de que possui um usuário interessado no livro. O proprietário então terá acesso ao endereço do usuário e irá até a transportadora para enviar o livro.
 
+### 2.3. Buscar livros disponíveis
+O usuário pode pesquisar por livros disponíveis para doação, procurando tanto por títulos específicos quanto navegando por um tema e filtrando os resultados por gênero, autor, ou localização (proximidade do doador).
+
 ## 3. Completos
 > Listagem de casos de uso completos.
 
