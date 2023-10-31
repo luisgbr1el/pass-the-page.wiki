@@ -21,3 +21,8 @@ O **Pass the Page** se trata de uma plataforma de doação de livros que promove
 ## Prototipação
 - Ferramenta de **prototipação de interface** utilizada: [Figma](https://www.figma.com).
      - Protótipos localizados nos [Casos de uso](https://github.com/luisgbr1el/pass-the-page/wiki/Casos-de-uso).
+
+## Modelagem de domínio e diagramas
+- Ferramenta de **criação dos diagramas** utilizada: [Lucidchart](https://lucid.app/)
+     - Diagramas localizados em [Modelo de domínio e diagramas de sequência](https://github.com/luisgbr1el/pass-the-page/wiki/Modelo-de-Dom%C3%ADnio-e-Diagramas-de-Sequ%C3%AAncia)
+
