@@ -26,3 +26,14 @@ O **Pass the Page** se trata de uma plataforma de doação de livros que promove
 - Ferramenta de **criação dos diagramas** utilizada: [Lucidchart](https://lucid.app/)
      - Diagramas localizados em [Modelo de domínio e diagramas de sequência](https://github.com/luisgbr1el/pass-the-page/wiki/Modelo-de-Dom%C3%ADnio-e-Diagramas-de-Sequ%C3%AAncia)
 
+## Especificação Suplementar
+### Requisitos Funcionais:
+- O sistema deve permitir que os usuários cadastrem livros que desejam doar ou trocar.
+- Os usuários devem poder buscar livros disponíveis para doação ou troca com base em critérios como título, autor, gênero, idioma, e estado de conservação.
+- Deve haver um sistema de mensagens para que os usuários possam combinar detalhes da doação/troca.
+- O sistema deve permitir que os usuários classifiquem e avaliem as transações realizadas.
+### Requisitos Não Funcionais:
+- O sistema deve ser acessível por meio de dispositivos móveis e navegadores web.
+- Deve ser intuitivo e de fácil uso para usuários.
+- Deve ser seguro para proteger informações pessoais e dados sensíveis.
+- O sistema deve ser capaz de lidar com um grande volume de transações simultâneas.
