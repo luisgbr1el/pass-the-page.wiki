@@ -32,7 +32,6 @@
 - adicione o livro em uma lista já existente ou crie uma nova, a nomendo por exemplo como "livros lidos". A lista será exibida no seu perfil.
 
 
-
 ## 2. Informais
 > Listagem de casos de uso informais.
 
@@ -44,6 +43,10 @@ O usuário proprietário do livro que outro usuário solicitou recebe uma notifi
 
 ### 2.3. Buscar livros disponíveis
 O usuário pode pesquisar por livros disponíveis para doação, procurando tanto por títulos específicos quanto navegando por um tema e filtrando os resultados por gênero, autor, ou localização (proximidade do doador).
+
+**Protótipo:**
+
+<img src="https://github.com/luisgbr1el/pass-the-page/assets/62726888/84d85bad-ce0f-4691-a668-a44b503f228e" width="300px">
 
 ### 2.4. Chat entre usuários
 Os usuários podem conversar entre si por meio de mensagems diretas dentro da plataforma, tanto para combinar detalhes sobre as doações quanto para criar amizades. A conversa pode ser iniciada quando os usuários seguirem um ao outro ou quando um usuário enviar solicitação de mensagem e o outro usuário aceitar.
@@ -79,6 +82,10 @@ Os usuários podem conversar entre si por meio de mensagems diretas dentro da pl
      - O sistema deve informar o problema ao usuário e pedir que ele digite uma data de nascimento válida.
 5. O usuário informa um número de telefone inválido ou que já está em uso.
      - O sistema deve informar o problema ao usuário e pedir que ele digite um número de telefone válido.
+
+**Protótipo:**
+
+<img src="https://github.com/luisgbr1el/pass-the-page/assets/62726888/b6fe769e-a023-4a51-8322-8d0bb12f052e" width="300px">
 
 ### 3.2. Editar perfil
 
@@ -117,6 +124,10 @@ Os usuários podem conversar entre si por meio de mensagems diretas dentro da pl
 **Fluxo alternativo:**
 1. O livro não existe mais no banco de dados ou já foi "resgatado" durante a busca feita pelo usuário.
      - O sistema deve mostrar a mensagem de que o livro não está mais disponível para "resgatar".
+
+**Protótipo:**
+
+<img src="https://github.com/luisgbr1el/pass-the-page/assets/62726888/a3583372-1b64-47f6-b62c-2676c74aac00" width="300px">
 
 ### 3.4. Excluir livro
 
