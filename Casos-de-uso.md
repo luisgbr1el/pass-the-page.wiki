@@ -122,8 +122,8 @@ Os usuários podem conversar entre si por meio de mensagems diretas dentro da pl
 2. Sistema mostra as informações do livro contendo título, autor, edição, editora, ano, nome do proprietário, localização do proprietário, etc;
 
 **Fluxo alternativo:**
-1. O livro não existe mais no banco de dados ou já foi "resgatado" durante a busca feita pelo usuário.
-     - O sistema deve mostrar a mensagem de que o livro não está mais disponível para "resgatar".
+1. O livro não existe mais no banco de dados ou já foi solicitado durante a busca feita pelo usuário.
+     - O sistema deve mostrar a mensagem de que o livro não está mais disponível para solicitar.
 
 **Protótipo:**
 
