@@ -23,7 +23,7 @@ O **Pass the Page** se trata de uma plataforma de doação de livros que promove
      - Protótipos localizados nos [Casos de uso](https://github.com/luisgbr1el/pass-the-page/wiki/Casos-de-uso).
 
 ## Modelagem de domínio e diagramas
-- Ferramenta de **criação dos diagramas** utilizada: [Lucidchart](https://lucid.app/)
+- Ferramenta de **criação dos diagramas** utilizada: [Lucidchart](https://lucid.app/).
      - Diagramas localizados em [Modelo de domínio e diagramas de sequência](https://github.com/luisgbr1el/pass-the-page/wiki/Modelo-de-Dom%C3%ADnio-e-Diagramas-de-Sequ%C3%AAncia).
 
 ## Especificação Suplementar
@@ -37,3 +37,7 @@ O **Pass the Page** se trata de uma plataforma de doação de livros que promove
 - Deve ser intuitivo e de fácil uso para usuários.
 - Deve ser seguro para proteger informações pessoais e dados sensíveis.
 - O sistema deve ser capaz de lidar com um grande volume de transações simultâneas.
+
+## Diagramas de Interação
+- Ferramenta de **criação dos diagramas** utilizada: [Draw.io](https://app.diagrams.net/).
+     - Diagramas localizados em [Diagramas de Interação](https://github.com/luisgbr1el/pass-the-page/wiki/Diagramas-de-intera%C3%A7%C3%A3o).
