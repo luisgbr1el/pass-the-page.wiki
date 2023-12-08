@@ -41,3 +41,7 @@ O **Pass the Page** se trata de uma plataforma de doação de livros que promove
 ## Diagramas de Interação
 - Ferramenta de **criação dos diagramas** utilizada: [Draw.io](https://app.diagrams.net/).
      - Diagramas localizados em [Diagramas de Interação](https://github.com/luisgbr1el/pass-the-page/wiki/Diagramas-de-intera%C3%A7%C3%A3o).
+
+## Diagrama de classes
+- Ferramenta de **criação dos diagramas** utilizada: [Draw.io](https://app.diagrams.net/).
+     - Diagrama localizado em [Diagrama de classes](https://github.com/luisgbr1el/pass-the-page/wiki/Diagrama-de-classes).
